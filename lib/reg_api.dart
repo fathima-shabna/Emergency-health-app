@@ -4,7 +4,7 @@ import 'package:dio/dio.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-String baseurl ='http://192.168.1.171:8000';
+String baseurl ='';
 Dio dio = Dio();
 
 Future<String?> registerUser({
